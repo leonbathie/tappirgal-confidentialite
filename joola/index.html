@@ -36,8 +36,7 @@ Dernière mise à jour : 12 décembre 2026</p>
 écrivez. Cette page dit ce qu'il en fait — et surtout ce qu'il n'en fait pas.</p>
 
 <div class="encadre">
-<p><strong>En une phrase :</strong> ce que vous tapez reste sur votre téléphone.
-Les saisies ordinaires restent sur l'appareil. Deux fonctions facultatives peuvent transmettre des données à des services tiers : le texte que <em>vous demandez</em> à traduire et l'audio lorsque vous lancez la dictée vocale.</p>
+<p><strong>En une phrase :</strong> vos saisies ordinaires restent sur votre appareil. La traduction en ligne et les fonctions d'IA ne sont pas actives dans la version Android actuelle. Si vous utilisez la dictée vocale, le service de reconnaissance de votre téléphone peut transmettre votre voix à son fournisseur.</p>
 </div>
 
 <h2>Ce qui ne se fait pas</h2>
@@ -47,23 +46,11 @@ rapport d'incident automatique, aucune régie publicitaire, aucun traceur</stron
 Nous ne créons pas de compte, nous ne demandons pas votre identité, et nous ne
 possédons aucun serveur où vos données pourraient être conservées.</p>
 
-<p>Les saisies ordinaires — messages, mots de passe, adresses, recherches — ne sont pas transmises par le clavier, sauf si vous choisissez de soumettre du texte à la traduction.</p>
+<p>Les saisies ordinaires — messages, mots de passe, adresses, recherches — ne sont pas envoyées par le clavier à un serveur de traduction ou d'intelligence artificielle.</p>
 
 <h2>Ce qui quitte le téléphone, et seulement cela</h2>
 
-<h3>1. La traduction, quand vous la demandez</h3>
-
-<p>Lorsque vous appuyez sur le bouton de traduction, le texte que vous avez saisi
-dans la boîte de traduction est envoyé à l'interface <em>Generative Language API</em>
-de Google (<code>generativelanguage.googleapis.com</code>) afin d'obtenir la
-traduction, puis affiché. C'est la seule adresse que l'application contacte.</p>
-
-<p>Rien d'autre ne l'accompagne : ni identifiant d'appareil, ni numéro de compte,
-ni historique. Google traite cette requête selon ses propres conditions
-(<a href="https://policies.google.com/privacy">policies.google.com/privacy</a>).
-En dehors de la traduction, le clavier ne réalise pas directement de requête réseau. Le service de dictée peut toutefois communiquer avec ses propres serveurs.</p>
-
-<h3>2. La dictée vocale, quand vous la lancez</h3>
+<h3>La dictée vocale, quand vous la lancez</h3>
 
 <p>Le bouton du micro fait appel au <strong>service de reconnaissance vocale de
 votre téléphone</strong>, celui d'Android. Sur la plupart des appareils, ce
@@ -71,12 +58,11 @@ service transmet l'audio aux serveurs de son éditeur — généralement Google 
 le transcrire. Ce traitement ne nous appartient pas et ne passe pas par nous :
 c'est le même que celui de n'importe quelle autre dictée sur votre appareil.
 L'enregistrement n'a lieu que pendant que la dictée est active, et nous n'en
-gardons rien.</p>
+gardons rien. Si le fournisseur est Google, sa <a href="https://policies.google.com/privacy">politique de confidentialité</a> s'applique à son traitement.</p>
 
 <h2>Ce qui reste sur l'appareil</h2>
 
-<p>Tout le reste. Ces données sont écrites dans l'espace privé de l'application,
-que le système d'Android réserve à celle-ci, et ne sont jamais transmises :</p>
+<p>Les données suivantes sont enregistrées dans l'espace privé de l'application. Elles ne sont pas envoyées par le clavier à nos serveurs. Les sauvegardes et exportations sont décrites ci-dessous :</p>
 
 <table>
 <tr><th>Donnée</th><th>À quoi elle sert</th><th>Combien de temps</th></tr>
@@ -100,6 +86,7 @@ que le système d'Android réserve à celle-ci, et ne sont jamais transmises :</
 <p>Désinstaller l'application efface tout cela. Vous pouvez aussi, sans
 désinstaller, vider le presse-papiers depuis son panneau et la liste des mots
 retenus depuis les réglages.</p>
+<p>Android peut sauvegarder ou restaurer certaines données de l'application selon les réglages de sauvegarde et de transfert de l'appareil. Vous pouvez aussi choisir un emplacement pour exporter ou importer vos données via le sélecteur de fichiers du système. La conservation des copies ainsi créées dépend de vos réglages et de l'emplacement choisi.</p>
 
 <h2>Les autorisations, et pourquoi</h2>
 
@@ -107,7 +94,7 @@ retenus depuis les réglages.</p>
 <tr><th>Autorisation</th><th>Pourquoi</th></tr>
 <tr>
   <td><code>INTERNET</code></td>
-  <td>Uniquement pour la traduction décrite plus haut. Sans elle, le reste du clavier fonctionne à l'identique.</td>
+  <td>Autorisée dans le manifeste Android, mais les fonctions de traduction en ligne et d'IA ne sont pas actives dans cette version. Le service de dictée du téléphone peut utiliser sa propre connexion.</td>
 </tr>
 <tr>
   <td><code>RECORD_AUDIO</code></td>
@@ -115,8 +102,7 @@ retenus depuis les réglages.</p>
 </tr>
 </table>
 
-<p>L'application ne demande ni votre position, ni vos contacts, ni vos photos et
-images, ni votre appareil photo, ni la liste de vos applications. Une image que
+<p>L'application ne demande ni votre position, ni vos contacts, ni votre appareil photo, ni un accès général à vos photos. Elle peut consulter les claviers installés pour vous permettre de changer de clavier. Si vous choisissez une photo de fond via le sélecteur Android, une copie est conservée localement pour afficher ce fond. Une image que
 vous copiez vous-même peut être collée depuis le presse-papiers du clavier :
 une copie temporaire en est faite dans le cache de l'application le temps que
 l'application destinataire la reçoive, et elle est effacée au bout d'une heure.</p>
@@ -147,7 +133,7 @@ you type. This page says what it does with that — and above all, what it
 does not.</p>
 
 <div class="encadre">
-<p><strong>In one sentence:</strong> what you type stays on your phone. Ordinary typing stays on the device. Two optional features may send data to third-party services: the text <em>you ask</em> to have translated and audio when you start voice dictation.</p>
+<p><strong>In one sentence:</strong> ordinary typing stays on your device. Online translation and AI features are not active in the current Android version. If you use voice dictation, your phone's speech recognition service may send your audio to its provider.</p>
 </div>
 
 <h2>What the app does not do</h2>
@@ -156,35 +142,22 @@ does not.</p>
 advertising SDK, no tracker</strong>. We create no account, we do not ask who you
 are, and we own no server on which your data could be kept.</p>
 
-<p>Ordinary typing — messages, passwords, addresses, searches — is not transmitted by the keyboard unless you choose to submit text for translation.</p>
+<p>Ordinary typing — messages, passwords, addresses, searches — is not sent by the keyboard to a translation or artificial intelligence server.</p>
 
 <h2>What leaves the phone, and only this</h2>
 
-<h3>1. Translation, when you ask for it</h3>
-
-<p>When you press the translate button, the text you entered in the translation
-box is sent to Google's <em>Generative Language API</em>
-(<code>generativelanguage.googleapis.com</code>) to obtain the translation, which
-is then displayed. This is the only address the app contacts.</p>
-
-<p>Nothing accompanies it: no device identifier, no account number, no history.
-Google handles that request under its own terms
-(<a href="https://policies.google.com/privacy">policies.google.com/privacy</a>).
-Outside translation, the keyboard makes no direct network requests. The speech recognition service may nevertheless contact its own servers.</p>
-
-<h3>2. Voice dictation, when you start it</h3>
+<h3>Voice dictation, when you start it</h3>
 
 <p>The microphone button calls your phone's <strong>own speech recognition
 service</strong>, provided by Android. On most devices that service sends the
 audio to its vendor's servers — usually Google — for transcription. That
 processing is not ours and does not pass through us: it is the same one any other
 dictation on your device uses. Recording happens only while dictation is active,
-and we keep none of it.</p>
+and we keep none of it. If the provider is Google, its <a href="https://policies.google.com/privacy">privacy policy</a> applies to its processing.</p>
 
 <h2>What stays on the device</h2>
 
-<p>Everything else. This data is written to the app's private storage, which
-Android reserves for it, and is never transmitted:</p>
+<p>The following data is stored in the app's private storage. It is not sent by the keyboard to our servers. Backups and exports are described below:</p>
 
 <table>
 <tr><th>Data</th><th>What it is for</th><th>How long</th></tr>
@@ -207,6 +180,7 @@ Android reserves for it, and is never transmitted:</p>
 
 <p>Uninstalling erases all of it. You can also, without uninstalling, empty the
 clipboard from its panel and the learned-word list from the settings.</p>
+<p>Android may back up or restore some app data according to the device's backup and transfer settings. You can also choose a location to export or import your data through the system file picker. Retention of those copies depends on your settings and chosen location.</p>
 
 <h2>Permissions, and why</h2>
 
@@ -214,7 +188,7 @@ clipboard from its panel and the learned-word list from the settings.</p>
 <tr><th>Permission</th><th>Why</th></tr>
 <tr>
   <td><code>INTERNET</code></td>
-  <td>Only for the translation described above. Without it, the rest of the keyboard works exactly the same.</td>
+  <td>Declared in the Android manifest, but online translation and AI features are not active in this version. The phone's speech recognition service may use its own network connection.</td>
 </tr>
 <tr>
   <td><code>RECORD_AUDIO</code></td>
@@ -222,8 +196,7 @@ clipboard from its panel and the learned-word list from the settings.</p>
 </tr>
 </table>
 
-<p>The app asks for neither your location, nor your contacts, nor your photos
-and images, nor your camera, nor the list of your installed apps. An image you
+<p>The app does not request your location, contacts, camera, or broad access to your photos. It can query installed keyboards so you can switch keyboards. If you select a background photo through the Android picker, a copy is stored locally to display that background. An image you
 copy yourself can be pasted from the keyboard's clipboard: a temporary copy is
 made in the app's cache so the receiving app can read it, and it is deleted
 after an hour.</p>
