@@ -29,8 +29,9 @@
 <body>
 
 <h1>Politique de confidentialité</h1>
-<p class="date">Tappirgal Pulaar — <code>com.pulaar.clavier</code><br>
-Dernière mise à jour : 24 décembre 2026</p>
+<p class="date">Tappirgal Pulaar — <code>com.pulaar.clavier</code> sur Android,
+<code>com.fulfulde.clavier</code> sur iPhone<br>
+Dernière mise à jour : 26 décembre 2026</p>
 
 <p><strong>Tappirgal Pulaar est un clavier.</strong> Il voit donc tout ce que vous
 écrivez. Cette page dit ce qu'il en fait — et surtout ce qu'il n'en fait pas.</p>
@@ -58,13 +59,17 @@ transmis à personne, ni à nous, ni à un tiers.</p>
 <p>Lorsque vous appuyez sur le bouton de traduction, le texte que vous avez saisi
 dans la boîte de traduction est envoyé à l'interface <em>Generative Language API</em>
 de Google (<code>generativelanguage.googleapis.com</code>) afin d'obtenir la
-traduction, puis affiché. C'est la seule adresse que l'application contacte.</p>
+traduction, puis affiché. Avec celle d'où vient la dictée, décrite plus bas, c'est la
+seule adresse que l'application contacte.</p>
 
 <p>Rien d'autre ne l'accompagne : ni identifiant d'appareil, ni numéro de compte,
 ni historique. Google traite cette requête selon ses propres conditions
 (<a href="https://policies.google.com/privacy">policies.google.com/privacy</a>).
-Si vous ne vous servez pas de la traduction, l'application n'émet aucune requête
-réseau.</p>
+Si vous ne demandez ni traduction ni téléchargement de la dictée, l'application n'émet
+aucune requête réseau.</p>
+
+<p><strong>Sur iPhone</strong>, cette traduction n'existe pas : ni l'application ni le
+clavier ne se connectent à quoi que ce soit.</p>
 
 <h3>2. La dictée vocale, quand vous la lancez</h3>
 
@@ -74,14 +79,20 @@ elle-même qui écrit ce que vous dites, sans connexion. Le son passe dans la
 mémoire du téléphone le temps d'être compris, et s'oublie aussitôt : il n'est ni
 enregistré, ni envoyé.</p>
 
-<p>Ce qui sait le pulaar pèse lourd : le clavier vous propose de le télécharger
-une seule fois, la première fois que vous touchez le micro. Le fichier vient de
+<p><strong>Sur iPhone</strong>, l'application et le clavier vous écoutent de la même
+façon, sans connexion. Le micro ne s'ouvre que quand vous touchez son bouton. Il se
+ferme quand vous touchez « Terminer », quand vous tapez une touche, après huit
+secondes sans un mot, ou quand le clavier s'en va. Ce qui sait le pulaar est déjà dans
+l'application : rien ne se télécharge.</p>
+
+<p>Sur Android, ce qui sait le pulaar pèse lourd : le clavier vous propose de le
+télécharger une seule fois, la première fois que vous touchez le micro. Le fichier vient de
 GitHub, où nous l'avons déposé. GitHub voit alors, comme tout site que l'on
 visite, l'adresse internet du téléphone qui le demande ; rien de ce que vous dites
 ou écrivez ne lui est donné.</p>
 
-<p>Quand le clavier est sur le français, l'anglais ou l'arabe, ou si ce
-téléchargement n'est pas possible, le bouton du micro fait appel au
+<p>Sur Android encore, quand le clavier est sur le français, l'anglais ou l'arabe, ou si
+ce téléchargement n'est pas possible, le bouton du micro fait appel au
 <strong>service de reconnaissance vocale de votre téléphone</strong>, celui
 d'Android. Sur la plupart des appareils, ce
 service transmet l'audio aux serveurs de son éditeur — généralement Google — pour
@@ -93,14 +104,14 @@ gardons rien.</p>
 <h2>Ce qui reste sur l'appareil</h2>
 
 <p>Tout le reste. Ces données sont écrites dans l'espace privé de l'application,
-que le système d'Android réserve à celle-ci, et ne sont jamais transmises :</p>
+que le téléphone réserve à celle-ci, et ne sont jamais transmises :</p>
 
 <table>
 <tr><th>Donnée</th><th>À quoi elle sert</th><th>Combien de temps</th></tr>
 <tr>
   <td>Le presse-papiers du clavier</td>
   <td>Retrouver et recoller ce que vous avez copié</td>
-  <td><strong>Vingt minutes</strong>, puis effacé. Sauf les éléments que vous épinglez, gardés jusqu'à leur retrait. Un interrupteur du panneau arrête complètement cette mémoire.</td>
+  <td>Sur Android, <strong>vingt minutes</strong>, puis effacé. Sur iPhone, les <strong>douze derniers textes</strong>, jusqu'à ce que d'autres les remplacent ou que vous les retiriez. Sauf les éléments que vous épinglez, gardés jusqu'à leur retrait. Un interrupteur du panneau arrête complètement cette mémoire.</td>
 </tr>
 <tr>
   <td>Les mots que le clavier retient</td>
@@ -124,11 +135,19 @@ retenus depuis les réglages.</p>
 <tr><th>Autorisation</th><th>Pourquoi</th></tr>
 <tr>
   <td><code>INTERNET</code></td>
-  <td>Uniquement pour la traduction décrite plus haut. Sans elle, le reste du clavier fonctionne à l'identique.</td>
+  <td>Sur Android, uniquement pour les deux usages décrits plus haut : traduire le texte que vous demandez à traduire, et télécharger la dictée, une seule fois. Sans elle, le reste du clavier fonctionne à l'identique.</td>
 </tr>
 <tr>
   <td><code>RECORD_AUDIO</code></td>
   <td>La dictée vocale. Le micro ne s'active que pendant que vous dictez, et jamais autrement.</td>
+</tr>
+<tr>
+  <td>Micro, sur iPhone</td>
+  <td>La dictée vocale, dans l'application et dans le clavier. Le refuser n'empêche rien d'autre.</td>
+</tr>
+<tr>
+  <td>« Accès complet », sur iPhone</td>
+  <td>Lire ce que vous avez copié ailleurs quand vous le collez, et vous écouter quand vous touchez le micro du clavier. iOS dit que cet accès <em>permettrait</em> d'envoyer ce que vous tapez : ce clavier n'envoie rien. Le refuser n'empêche rien d'autre.</td>
 </tr>
 </table>
 
@@ -158,8 +177,9 @@ n'arrive dans l'application.</p>
 <hr>
 
 <h1 id="en">Privacy Policy</h1>
-<p class="date">Tappirgal Pulaar — <code>com.pulaar.clavier</code><br>
-Last updated: 24 December 2026</p>
+<p class="date">Tappirgal Pulaar — <code>com.pulaar.clavier</code> on Android,
+<code>com.fulfulde.clavier</code> on iPhone<br>
+Last updated: 26 December 2026</p>
 
 <p><strong>Tappirgal Pulaar is a keyboard.</strong> It therefore sees everything
 you type. This page says what it does with that — and above all, what it
@@ -187,12 +207,17 @@ no one, neither to us nor to a third party.</p>
 <p>When you press the translate button, the text you entered in the translation
 box is sent to Google's <em>Generative Language API</em>
 (<code>generativelanguage.googleapis.com</code>) to obtain the translation, which
-is then displayed. This is the only address the app contacts.</p>
+is then displayed. Together with the one dictation is downloaded from, described below,
+this is the only address the app contacts.</p>
 
 <p>Nothing accompanies it: no device identifier, no account number, no history.
 Google handles that request under its own terms
 (<a href="https://policies.google.com/privacy">policies.google.com/privacy</a>).
-If you do not use translation, the app makes no network request at all.</p>
+If you ask for neither a translation nor the dictation download, the app makes no
+network request at all.</p>
+
+<p><strong>On iPhone</strong> there is no such translation: neither the app nor the
+keyboard connects to anything.</p>
 
 <h3>2. Voice dictation, when you start it</h3>
 
@@ -201,13 +226,19 @@ keyboard is set to Pulaar, or to its three languages, the app itself writes what
 you say, without a connection. The sound stays in the phone's memory just long
 enough to be understood, then it is gone: it is neither recorded nor sent.</p>
 
-<p>The part that knows Pulaar is large, so the keyboard offers to download it
+<p><strong>On iPhone</strong>, the app and the keyboard listen in the same way, without a
+connection. The microphone opens only when you touch its button. It closes when you
+touch “Terminer” (Finish), when you type a key, after eight seconds without a word, or
+when the keyboard goes away. The part that knows Pulaar is already inside the app:
+nothing is downloaded.</p>
+
+<p>On Android, the part that knows Pulaar is large, so the keyboard offers to download it
 once, the first time you touch the microphone. The file comes from GitHub, where
 we placed it. Like any site you visit, GitHub then sees the internet address of
 the phone that asks for it; nothing you say or write is given to it.</p>
 
-<p>When the keyboard is set to French, English or Arabic, or if that download is
-not possible, the microphone button calls your phone's <strong>own speech
+<p>Again on Android, when the keyboard is set to French, English or Arabic, or if that
+download is not possible, the microphone button calls your phone's <strong>own speech
 recognition service</strong>, provided by Android. On most devices that service sends the
 audio to its vendor's servers — usually Google — for transcription. That
 processing is not ours and does not pass through us: it is the same one any other
@@ -217,14 +248,14 @@ and we keep none of it.</p>
 <h2>What stays on the device</h2>
 
 <p>Everything else. This data is written to the app's private storage, which
-Android reserves for it, and is never transmitted:</p>
+the phone reserves for it, and is never transmitted:</p>
 
 <table>
 <tr><th>Data</th><th>What it is for</th><th>How long</th></tr>
 <tr>
   <td>The keyboard clipboard</td>
   <td>Finding and re-pasting what you copied</td>
-  <td><strong>Twenty minutes</strong>, then erased. Except items you pin, kept until you remove them. A switch in the panel turns this memory off entirely.</td>
+  <td>On Android, <strong>twenty minutes</strong>, then erased. On iPhone, the <strong>last twelve texts</strong>, until others replace them or you remove them. Except items you pin, kept until you remove them. A switch in the panel turns this memory off entirely.</td>
 </tr>
 <tr>
   <td>Words the keyboard learns</td>
@@ -247,11 +278,19 @@ clipboard from its panel and the learned-word list from the settings.</p>
 <tr><th>Permission</th><th>Why</th></tr>
 <tr>
   <td><code>INTERNET</code></td>
-  <td>Only for the translation described above. Without it, the rest of the keyboard works exactly the same.</td>
+  <td>On Android, only for the two uses described above: translating the text you ask to have translated, and downloading dictation, once. Without it, the rest of the keyboard works exactly the same.</td>
 </tr>
 <tr>
   <td><code>RECORD_AUDIO</code></td>
   <td>Voice dictation. The microphone is active only while you dictate, never otherwise.</td>
+</tr>
+<tr>
+  <td>Microphone, on iPhone</td>
+  <td>Voice dictation, in the app and in the keyboard. Refusing it prevents nothing else.</td>
+</tr>
+<tr>
+  <td>“Full Access”, on iPhone</td>
+  <td>Reading what you copied elsewhere when you paste it, and listening to you when you touch the keyboard's microphone. iOS says this access <em>would allow</em> what you type to be sent: this keyboard sends nothing. Refusing it prevents nothing else.</td>
 </tr>
 </table>
 
